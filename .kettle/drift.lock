@@ -3,9 +3,9 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        62,
-        101,
-        183
+        81,
+        120,
+        202
       ]
     }
   ],
@@ -13,9 +13,9 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        63,
-        102,
-        184
+        82,
+        121,
+        203
       ]
     }
   ],
@@ -23,8 +23,18 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        67,
-        87
+        30,
+        86,
+        106
+      ]
+    }
+  ],
+  "- documentation (1)\n- other (1)": [
+    {
+      "file": "CHANGELOG.md",
+      "lines": [
+        31,
+        125
       ]
     }
   ],
@@ -32,9 +42,9 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        68,
-        88,
-        124
+        87,
+        107,
+        143
       ]
     }
   ],
@@ -42,8 +52,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        69,
-        125
+        88,
+        144
       ]
     }
   ],
