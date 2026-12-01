@@ -316,7 +316,7 @@ module Kettle
             end
           end
           action_progress.stop
-          commit_written_pins! if @options[:commit] && state[:changed_files].any?
+          commit_written_pins!(state[:changed_files]) if @options[:commit] && state[:changed_files].any?
           progress_message("Action resolution checks: #{action_progress.cached_count} cached, #{action_progress.live_count} live.") if action_count.positive?
           emit_event(
             "summary",
@@ -898,7 +898,7 @@ module Kettle
         # Commit (and optionally push) the workflow files written by this run.
         # Scoped to .github/workflows so unrelated dirty files are never
         # swept into the pin commit. No-op when nothing changed.
-        def commit_written_pins!
+        def commit_written_pins!(files)
           commit_message = "🔒️ Pin GitHub Actions SHAs"
           # @options[:root] may be anywhere (often ".github/workflows" under
           # the process cwd); anchor every git invocation at the containing
@@ -909,20 +909,24 @@ module Kettle
             return
           end
           project_root = git_dir.strip
+          # Stage exactly the files this run wrote, as absolute paths. A fixed
+          # ".github/workflows" pathspec is wrong when the repo toplevel is
+          # above the scanned project (monorepos): it matches the wrong dir.
+          paths = files.map { |f| File.expand_path(f) }
           stdout, stderr, status = Open3.capture3(
-            "git", "-C", project_root, "add", "--", ".github/workflows"
+            "git", "-C", project_root, "add", "--", *paths
           )
           unless status.success?
             progress_message("Could not stage updated workflow files: #{(stdout + stderr).strip}")
             return
           end
 
-          stdout, stderr, status = Open3.capture3("git", "-C", project_root, "commit", "-m", commit_message)
+          stdout, stderr, status = Open3.capture3("git", "-C", project_root, "commit", "-m", commit_message, "--", *paths)
           unless status.success?
             # Nothing to commit (race with another writer) is benign; anything
             # else is reported but does not flip the exit code — the pin files
             # themselves were written successfully.
-            progress_message("Could not commit updated workflow files: #{(stdout + stderr).strip}") unless stderr.match?(/nothing to commit|no changes added/i)
+            progress_message("Could not commit updated workflow files: #{(stdout + stderr).strip}") unless (stdout + stderr).match?(/nothing to commit|no changes added/i)
             return
           end
           progress_message("Committed updated workflow files: #{commit_message}")
