@@ -70,7 +70,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.22...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.23...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -84,6 +84,62 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 
 <h3 id="security">Security</h3>
 
+<h2 id="0323---2026-12-04">
+<a href="https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.22...v0.3.23">0.3.23</a> - 2026-12-04</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/kettle-dev/kettle-gha-pins/releases/tag/v0.3.23">v0.3.23</a>
+</li>
+  <li>COVERAGE: 96.23% – 1098/1141 lines in 8 files</li>
+  <li>BRANCH COVERAGE: 85.25% – 445/522 branches in 8 files</li>
+  <li>25.89% documented</li>
+</ul>
+
+<h3 id="added-1">Added</h3>
+
+<ul>
+  <li>kettle-jem-template-20261025-001 - Duel performance regression guards: the<br>
+Perf workflow compares each pull request, each push to main, and, on a<br>
+schedule, the last release, and <code>rake duel</code> compares local changes, with<br>
+the benchmarks in <code>duel/</code>.</li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>[kc] kettle-jem/template: updated 34 project files since the last release:
+    <ul>
+      <li>code and tests (1)</li>
+      <li>configuration (1)</li>
+      <li>dependencies (12)</li>
+      <li>documentation (3)</li>
+      <li>other (9)</li>
+      <li>workflows (8)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261203-002 - Updated <code>CODE_OF_CONDUCT.md</code> and README<br>
+badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.</li>
+  <li>kettle-jem-template-20261203-004 - Development Gemfiles now pass<br>
+<code>relative_paths: true</code> to <code>nomono</code> (<code>&gt;= 1.1.20</code>) so sibling <code>Gemfile.lock</code><br>
+PATH remotes stay relative and checkout-independent.</li>
+  <li>
+    <p>kettle-jem-template-20261203-006 - Trimmed generated <code>AGENTS.md</code> to ~4k<br>
+characters by removing duplicate sections, a hardcoded local path, and<br>
+IDE-specific tool names.</p>
+  </li>
+  <li>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
+Windows) out of <code>.github/workflows/current.yml</code> into <code>.github/workflows/platforms.yml</code><br>
+(with <code>fail-fast: false</code>) so macOS runner starvation does not turn the Current MRI badge red.</li>
+</ul>
+
+<h3 id="removed-1">Removed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261203-005 - Removed retired Tidelift funding links<br>
+and badges; <code>SECURITY.md</code> now directs vulnerability reports to GitHub Private<br>
+Vulnerability Reporting.</li>
+</ul>
+
 <h2 id="0322---2026-11-27">
 <a href="https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.21...v0.3.22">0.3.22</a> - 2026-11-27</h2>
 
@@ -95,7 +151,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 18 project files since the last release:
@@ -124,7 +180,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="added-1">Added</h3>
+<h3 id="added-2">Added</h3>
 
 <ul>
   <li>–offline-fallback flag and KETTLE_GHA_PINS_OFFLINE_FALLBACK env switch: with –offline, fetch live from the GitHub API on a cache miss and populate the cache instead of failing with ‘offline cache miss’ (family pins runs no longer die on newly introduced actions)</li>
@@ -141,7 +197,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 8 project files:
@@ -171,7 +227,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>
@@ -204,7 +260,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 8 project files:
@@ -233,7 +289,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 12 project files:
@@ -262,7 +318,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="added-2">Added</h3>
+<h3 id="added-3">Added</h3>
 
 <ul>
   <li>kettle-jem-template-20260913-001 - Templating now also surfaces a review<br>
@@ -273,7 +329,7 @@ dependency doesn’t support one or more of this project’s declared<br>
 engine support needs.</li>
 </ul>
 
-<h3 id="changed-6">Changed</h3>
+<h3 id="changed-7">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 19 project files:
@@ -308,7 +364,7 @@ engine support needs.</li>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="changed-7">Changed</h3>
+<h3 id="changed-8">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 10 project files:
@@ -335,7 +391,7 @@ engine support needs.</li>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="changed-8">Changed</h3>
+<h3 id="changed-9">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 8 project files:
@@ -381,7 +437,7 @@ engine support needs.</li>
   <li>25.93% documented</li>
 </ul>
 
-<h3 id="changed-9">Changed</h3>
+<h3 id="changed-10">Changed</h3>
 
 <ul>
   <li>
@@ -425,7 +481,7 @@ engine support needs.</li>
   <li>26.17% documented</li>
 </ul>
 
-<h3 id="added-3">Added</h3>
+<h3 id="added-4">Added</h3>
 
 <ul>
   <li>Add JSON action inventory and cache review modes, strict offline pin resolution, and configurable action metadata TTL handling.</li>
@@ -511,7 +567,7 @@ preserving comments and trailing commas during template updates.</li>
   <li>24.04% documented</li>
 </ul>
 
-<h3 id="changed-10">Changed</h3>
+<h3 id="changed-11">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260801-001 - Generated README gem dashboard links now<br>
@@ -543,7 +599,7 @@ matching Galtzo-hosted asset exists.</li>
   <li>24.04% documented</li>
 </ul>
 
-<h3 id="added-4">Added</h3>
+<h3 id="added-5">Added</h3>
 
 <h3 id="fixed-9">Fixed</h3>
 
@@ -597,7 +653,7 @@ an adjacent SHA-pin comment needs normalization.</li>
   <li>24.75% documented</li>
 </ul>
 
-<h3 id="added-5">Added</h3>
+<h3 id="added-6">Added</h3>
 
 <ul>
   <li>
@@ -611,7 +667,7 @@ RSpec helpers provided by <code>kettle-test</code>.</p>
   </li>
 </ul>
 
-<h3 id="changed-11">Changed</h3>
+<h3 id="changed-12">Changed</h3>
 
 <ul>
   <li>
@@ -660,7 +716,7 @@ installs are not reported as project lint debt.</li>
   <li>22.77% documented</li>
 </ul>
 
-<h3 id="changed-12">Changed</h3>
+<h3 id="changed-13">Changed</h3>
 
 <ul>
   <li>The <code>kettle-gha-pins</code> executable now supports <code>-v</code> / <code>--version</code> and prints a<br>
@@ -686,7 +742,7 @@ in shipped executables.</li>
   <li>22.77% documented</li>
 </ul>
 
-<h3 id="changed-13">Changed</h3>
+<h3 id="changed-14">Changed</h3>
 
 <ul>
   <li>
@@ -742,7 +798,7 @@ versions.</li>
   <li>22.22% documented</li>
 </ul>
 
-<h3 id="added-6">Added</h3>
+<h3 id="added-7">Added</h3>
 
 <ul>
   <li>Added the shared <code>PersistentActionCache</code>, <code>GitHubClient</code>, and action ref<br>
@@ -764,7 +820,7 @@ workflow YAML files and updating action refs to immutable SHAs.</li>
   <li>Initial release</li>
 </ul>
 
-<h3 id="added-7">Added</h3>
+<h3 id="added-8">Added</h3>
 
 <ul>
   <li>Added <code>Kettle::Gha::Pins::VersionRubric</code> as the shared version parsing,<br>
@@ -772,7 +828,7 @@ canonicalization, and upgrade-target selection API for GitHub Actions pin<br>
 maintenance.</li>
 </ul>
 
-<h3 id="changed-14">Changed</h3>
+<h3 id="changed-15">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260716-002 - Generated gemspec manifests now ship fewer<br>

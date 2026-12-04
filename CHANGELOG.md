@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.3.23] - 2026-12-04
+
+- TAG: [v0.3.23][0.3.23t]
+- COVERAGE: 96.23% -- 1098/1141 lines in 8 files
+- BRANCH COVERAGE: 85.25% -- 445/522 branches in 8 files
+- 25.89% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -48,17 +67,11 @@ Please file a bug if you notice a violation of semantic versioning.
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false`) so macOS runner starvation does not turn the Current MRI badge red.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.3.22] - 2026-11-27
 
@@ -532,7 +545,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20260720-005 - Generated README Support & Community rows
   now include a RubyForum help badge.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.22...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.23...HEAD
+[0.3.23]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.22...v0.3.23
+[0.3.23t]: https://github.com/kettle-dev/kettle-gha-pins/releases/tag/v0.3.23
 [0.3.22]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.21...v0.3.22
 [0.3.22t]: https://github.com/kettle-dev/kettle-gha-pins/releases/tag/v0.3.22
 [0.3.21]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.20...v0.3.21
