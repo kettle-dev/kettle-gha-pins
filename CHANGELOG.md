@@ -22,14 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 32 project files since the last release:
-  - dependencies (10)
-  - other (2)
-  - workflows (20)
-
-- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
-  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
-
 ### Deprecated
 
 ### Removed
@@ -37,6 +29,23 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.3.25] - 2026-12-06
+
+- TAG: [v0.3.25][0.3.25t]
+- COVERAGE: 96.23% -- 1098/1141 lines in 8 files
+- BRANCH COVERAGE: 85.25% -- 445/522 branches in 8 files
+- 25.89% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 32 project files since the last release:
+  - dependencies (10)
+  - other (2)
+  - workflows (20)
+
+- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
+  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
 ## [0.3.24] - 2026-12-04
 
@@ -569,7 +578,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20260720-005 - Generated README Support & Community rows
   now include a RubyForum help badge.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.24...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.25...HEAD
+[0.3.25]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.24...v0.3.25
+[0.3.25t]: https://github.com/kettle-dev/kettle-gha-pins/releases/tag/v0.3.25
 [0.3.24]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.23...v0.3.24
 [0.3.24t]: https://github.com/kettle-dev/kettle-gha-pins/releases/tag/v0.3.24
 [0.3.23]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.22...v0.3.23
