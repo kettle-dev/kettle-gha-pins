@@ -22,16 +22,29 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.3.27] - 2026-12-13
+
+- TAG: [v0.3.27][0.3.27t]
+- COVERAGE: 96.23% -- 1098/1141 lines in 8 files
+- BRANCH COVERAGE: 85.25% -- 445/522 branches in 8 files
+- 25.89% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 14 project files since the last release:
   - dependencies (8)
   - documentation (2)
   - other (4)
 
 - kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.
-
-### Deprecated
-
-### Removed
 
 ### Fixed
 
@@ -40,8 +53,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261212-005 - Generated `Appraisal.root.gemfile` now declares `gem "nomono"` outside the env-gated direct-sibling block (guarded by `!respond_to?(:generator_only)` and skipped below Ruby 3.2, nomono's own floor), so Bundler keeps nomono registry-locked in `Appraisal.root.gemfile.lock` across rewrites in every env while old-Ruby compatibility lanes can still bundle; previously the first plain-env `bundle` run dropped it and release bootstrap isolation failed with `Cannot isolate Gemfile bootstrap "nomono"`.
 
 - kettle-jem-template-20261212-006 - Generated `Appraisal.root.gemfile` loads `gemfiles/modular/templating.gemfile` under plain Bundler (`bundle check`/`install`/`update`) when `K_JEM_TEMPLATING=true` or `STRUCTUREDMERGE_DEV` is set, not only inside `generator_only`, so unreleased StructuredMerge siblings resolve outside Appraisal generation.
-
-### Security
 
 ## [0.3.26] - 2026-12-12
 
@@ -635,7 +646,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20260720-005 - Generated README Support & Community rows
   now include a RubyForum help badge.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.26...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.27...HEAD
+[0.3.27]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.26...v0.3.27
+[0.3.27t]: https://github.com/kettle-dev/kettle-gha-pins/releases/tag/v0.3.27
 [0.3.26]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.25...v0.3.26
 [0.3.26t]: https://github.com/kettle-dev/kettle-gha-pins/releases/tag/v0.3.26
 [0.3.25]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.24...v0.3.25
