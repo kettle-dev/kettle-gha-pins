@@ -238,7 +238,7 @@ GEM
       simplecov-rcov (~> 0.3, >= 0.3.7)
       simplecov_lcov_formatter (~> 0.9, >= 0.9.0)
       version_gem (~> 1.1, >= 1.1.17)
-    kettle-test (2.0.35)
+    kettle-test (2.0.36)
       appraisal2 (~> 3.0, >= 3.0.6)
       backports (~> 3.0)
       kettle-ndjson (~> 0.1, >= 0.1.30)
@@ -747,7 +747,7 @@ CHECKSUMS
   kettle-ndjson (0.1.31) sha256=b640bdfc291512db34acb4ee24135d1e84a0c27a6af780fa1dd868d671efc687
   kettle-rb (0.1.28) sha256=98c48c4dd987b91616cbbf1c3eca13085d704b9157acc7a2bcf9391a48310529
   kettle-soup-cover (3.0.22) sha256=7d61a85948de27c6abacbfcb3249da5d7df85d0651119555361dcdf6ee5a0887
-  kettle-test (2.0.35) sha256=a24067f8b388a7e9a2b4d21850654f8127c5549a53d2ab38ae3f1659ced0303f
+  kettle-test (2.0.36) sha256=4fb6e3949c89fa618fc251c982bbbccccc720b051933f431622a45b39082f668
   kettle-wash (0.1.20) sha256=a18cf3544df26ab1e852c18986e1c919ddc0daf081a0f6e3f08d66e4e9d8c0c0
   kramdown (2.6.1) sha256=fbef3479b69c875aacb118dde77a40d6cc3a91e2c1d505a4c3f3f9e92d142641
   kramdown-parser-gfm (1.1.0) sha256=fb39745516427d2988543bf01fc4cf0ab1149476382393e0e9c48592f6581729
