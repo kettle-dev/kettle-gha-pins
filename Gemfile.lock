@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    kettle-gha-pins (0.3.27)
+    kettle-gha-pins (0.3.28)
       kettle-ndjson (~> 0.1, >= 0.1.23)
       ruby-progressbar (~> 1.13)
       tty-progressbar (~> 0.18)
@@ -743,7 +743,7 @@ CHECKSUMS
   kettle-deps-floor (0.1.9) sha256=96921ebbceb66a698a161087769b9ed53a8be633a18635789f08644ec93d9f14
   kettle-dev (3.1.49) sha256=624383477ebf54115473ef93df93b76d54b3ab6dac5ece2d75a78a6082ec4ae6
   kettle-family (1.3.81) sha256=edf07025709fd3f72e36b34bd2ee60374926c8f3bd827986a8e2d22dcc0ab983
-  kettle-gha-pins (0.3.27)
+  kettle-gha-pins (0.3.28)
   kettle-jem (8.0.5) sha256=145522781a05f1a30bfa089c094a9e7c1bc5c101e8a73c8d44ab616104170afa
   kettle-ndjson (0.1.31) sha256=b640bdfc291512db34acb4ee24135d1e84a0c27a6af780fa1dd868d671efc687
   kettle-rb (0.1.28) sha256=98c48c4dd987b91616cbbf1c3eca13085d704b9157acc7a2bcf9391a48310529
