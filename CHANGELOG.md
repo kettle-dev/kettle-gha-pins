@@ -22,22 +22,33 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 10 project files since the last release:
-  - dependencies (5)
-  - documentation (2)
-  - other (3)
-
 ### Deprecated
 
 ### Removed
 
 ### Fixed
 
+### Security
+
+## [0.3.28] - 2026-12-15
+
+- TAG: [v0.3.28][0.3.28t]
+- COVERAGE: 96.23% -- 1098/1141 lines in 8 files
+- BRANCH COVERAGE: 85.25% -- 445/522 branches in 8 files
+- 25.89% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 10 project files since the last release:
+  - dependencies (5)
+  - documentation (2)
+  - other (3)
+
+### Fixed
+
 - kettle-jem-template-20261213-001 - `.gitignore` no longer ignores the main `Gemfile.lock`: templating removes legacy `Gemfile.lock`, `/Gemfile.lock`, and `**/Gemfile.lock` rules, because the lockfile must be committed.
 
 - kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the `ruby-openid` gem in `ruby-openid2/`), passing nomono a `subdirs:` map, so the family `*_DEV` variable resolves them locally.
-
-### Security
 
 ## [0.3.27] - 2026-12-13
 
@@ -655,7 +666,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20260720-005 - Generated README Support & Community rows
   now include a RubyForum help badge.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.27...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.28...HEAD
+[0.3.28]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.27...v0.3.28
+[0.3.28t]: https://github.com/kettle-dev/kettle-gha-pins/releases/tag/v0.3.28
 [0.3.27]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.26...v0.3.27
 [0.3.27t]: https://github.com/kettle-dev/kettle-gha-pins/releases/tag/v0.3.27
 [0.3.26]: https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.25...v0.3.26
