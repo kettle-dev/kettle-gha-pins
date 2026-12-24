@@ -145,7 +145,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.28...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.29...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -159,6 +159,47 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 
 <h3 id="security">Security</h3>
 
+<h2 id="0329---2026-12-24">
+<a href="https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.28...v0.3.29">0.3.29</a> - 2026-12-24</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/kettle-dev/kettle-gha-pins/releases/tag/v0.3.29">v0.3.29</a>
+</li>
+  <li>COVERAGE: 96.23% – 1098/1141 lines in 8 files</li>
+  <li>BRANCH COVERAGE: 85.25% – 445/522 branches in 8 files</li>
+  <li>25.89% documented</li>
+</ul>
+
+<h3 id="added-1">Added</h3>
+
+<ul>
+  <li>kettle-jem-template-20261214-001 - Templating now adds new template defaults to <code>patterns</code> and <code>license_eye.dependency_licenses</code> in <code>.structuredmerge/kettle-jem.yml</code>, keeps project-added items, and drops only items the template itself removed (tracked under <code>config_defaults</code> in <code>.structuredmerge/kettle-jem.lock</code>). Empty <code>.github/FUNDING.yml</code> platform values (<code>open_collective</code>, <code>ko_fi</code>, <code>liberapay</code>, <code>buy_me_a_coffee</code>) are filled from configured funding values; existing values are never overwritten.</li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>[kc] kettle-jem/template: updated 17 project files since the last release:
+    <ul>
+      <li>configuration (2)</li>
+      <li>dependencies (12)</li>
+      <li>other (2)</li>
+      <li>workflows (1)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261215-001 - Default CI platforms to Linux for projects without a platform selection; macOS and Windows can be enabled in kettle-jem configuration.</li>
+  <li>kettle-jem-template-20261216-002 - Duel performance regression guards are now enabled by default for <code>full</code>-profile gems (opt out with <code>workflows.duel: false</code>), seeding a starter <code>duel/boot_duel.rb</code> (<code>duel_process</code> using <code>code:</code> for Duel 0.4.0+) when no <code>duel/**/*_duel.rb</code> benchmarks exist yet; existing projects with custom <code>duel_process</code> benchmarks should rename <code>ruby:</code> to <code>code:</code> for Duel 0.4.0.</li>
+</ul>
+
+<h3 id="fixed-1">Fixed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261216-001 - <code>README.md</code> templating removes a stale duplicate <code>## 🦷 FLOSS Funding</code> section (with its dangling <code>OPENCOLLECTIVE-ORGANIZATIONS:END</code> marker and duplicate <code>[kettle-readme-backers]</code> reference) left by kettle-jem 8.0.0, and separates headings glued to a closing HTML tag so they are recognized.</li>
+  <li>kettle-jem-template-20261217-001 - Copyright notices (<code>LICENSE.md</code> and related files) collapse author name aliases from kettle-jem’s packaged defaults even when this project’s <code>.structuredmerge/kettle-jem.yml</code> predates them, removing duplicate holder lines for the same person.</li>
+  <li>kettle-jem-template-20261222-001 - <code>.gitignore</code> now ignores <code>Gemfile.local.lock</code> unanchored at any depth so local-path Bundler lockfiles in standalone gems and monorepo subgems are not accidentally committed.</li>
+  <li>kettle-jem-template-20261223-001 - Ignore Combustion internal application test logs.</li>
+</ul>
+
 <h2 id="0328---2026-12-15">
 <a href="https://github.com/kettle-dev/kettle-gha-pins/compare/v0.3.27...v0.3.28">0.3.28</a> - 2026-12-15</h2>
 
@@ -170,7 +211,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 10 project files since the last release:
@@ -182,7 +223,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   </li>
 </ul>
 
-<h3 id="fixed-1">Fixed</h3>
+<h3 id="fixed-2">Fixed</h3>
 
 <ul>
   <li>
@@ -204,7 +245,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 14 project files since the last release:
@@ -217,7 +258,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.</li>
 </ul>
 
-<h3 id="fixed-2">Fixed</h3>
+<h3 id="fixed-3">Fixed</h3>
 
 <ul>
   <li>
@@ -242,13 +283,13 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="added-1">Added</h3>
+<h3 id="added-2">Added</h3>
 
 <ul>
   <li>kettle-jem-template-20261206-002 - New optional <code>templates.include</code> / <code>templates.exclude</code> config keys layer durable per-project deviations over the template profile’s default entries; both are re-applied on every templating run. Typical use: monorepos that lint at the root can exclude member RuboCop configs (<code>exclude: [.rubocop, .rubocop.yml, .rubocop_rspec.yml]</code>) without the profile sync restoring them.</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 22 project files since the last release:
@@ -265,7 +306,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>kettle-jem-template-20261210-003 - Gated <code>.github/workflows/platforms.yml</code> pull requests (macOS and Windows) on branch names (<code>platforms/*</code>, <code>macos/*</code>, <code>windows/*</code>, <code>feature/release*</code>) or <code>Release </code> PR titles — matching JRuby and TruffleRuby workflows — and documented the branch conventions in <code>CONTRIBUTING.md</code>.</li>
 </ul>
 
-<h3 id="fixed-3">Fixed</h3>
+<h3 id="fixed-4">Fixed</h3>
 
 <ul>
   <li>
@@ -308,7 +349,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 32 project files since the last release:
@@ -333,7 +374,7 @@ guidance on Ruby <code>&gt;= 3.2</code> (and single-threaded CLIs), recommending
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 11 project files since the last release:
@@ -357,7 +398,7 @@ convention and the <code>kettle-jem</code>-managed <code>version.rb</code> <code
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="added-2">Added</h3>
+<h3 id="added-3">Added</h3>
 
 <ul>
   <li>kettle-jem-template-20261025-001 - Duel performance regression guards: the<br>
@@ -366,7 +407,7 @@ schedule, the last release, and <code>rake duel</code> compares local changes, w
 the benchmarks in <code>duel/</code>.</li>
 </ul>
 
-<h3 id="changed-6">Changed</h3>
+<h3 id="changed-7">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 34 project files since the last release:
@@ -413,7 +454,7 @@ Vulnerability Reporting.</li>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="changed-7">Changed</h3>
+<h3 id="changed-8">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 18 project files since the last release:
@@ -442,7 +483,7 @@ Vulnerability Reporting.</li>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="added-3">Added</h3>
+<h3 id="added-4">Added</h3>
 
 <ul>
   <li>–offline-fallback flag and KETTLE_GHA_PINS_OFFLINE_FALLBACK env switch: with –offline, fetch live from the GitHub API on a cache miss and populate the cache instead of failing with ‘offline cache miss’ (family pins runs no longer die on newly introduced actions)</li>
@@ -459,7 +500,7 @@ Vulnerability Reporting.</li>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="changed-8">Changed</h3>
+<h3 id="changed-9">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 8 project files:
@@ -489,7 +530,7 @@ Vulnerability Reporting.</li>
   <li>25.89% documented</li>
 </ul>
 
-<h3 id="changed-9">Changed</h3>
+<h3 id="changed-10">Changed</h3>
 
 <ul>
   <li>
@@ -522,7 +563,7 @@ Vulnerability Reporting.</li>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="changed-10">Changed</h3>
+<h3 id="changed-11">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 8 project files:
@@ -551,7 +592,7 @@ Vulnerability Reporting.</li>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="changed-11">Changed</h3>
+<h3 id="changed-12">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 12 project files:
@@ -580,7 +621,7 @@ Vulnerability Reporting.</li>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="added-4">Added</h3>
+<h3 id="added-5">Added</h3>
 
 <ul>
   <li>kettle-jem-template-20260913-001 - Templating now also surfaces a review<br>
@@ -591,7 +632,7 @@ dependency doesn’t support one or more of this project’s declared<br>
 engine support needs.</li>
 </ul>
 
-<h3 id="changed-12">Changed</h3>
+<h3 id="changed-13">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 19 project files:
@@ -609,7 +650,7 @@ engine support needs.</li>
   </li>
 </ul>
 
-<h3 id="fixed-4">Fixed</h3>
+<h3 id="fixed-5">Fixed</h3>
 
 <ul>
   <li>Workflow discovery canonicalizes Windows paths so 8.3 aliases match the same files consistently.</li>
@@ -626,7 +667,7 @@ engine support needs.</li>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="changed-13">Changed</h3>
+<h3 id="changed-14">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 10 project files:
@@ -653,7 +694,7 @@ engine support needs.</li>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="changed-14">Changed</h3>
+<h3 id="changed-15">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 8 project files:
@@ -682,7 +723,7 @@ engine support needs.</li>
   <li>26.13% documented</li>
 </ul>
 
-<h3 id="fixed-5">Fixed</h3>
+<h3 id="fixed-6">Fixed</h3>
 
 <ul>
   <li>Retry transient GitHub Action metadata failures and report API response details during strict pin reviews.</li>
@@ -699,7 +740,7 @@ engine support needs.</li>
   <li>25.93% documented</li>
 </ul>
 
-<h3 id="changed-15">Changed</h3>
+<h3 id="changed-16">Changed</h3>
 
 <ul>
   <li>
@@ -721,7 +762,7 @@ engine support needs.</li>
   <li>25.93% documented</li>
 </ul>
 
-<h3 id="fixed-6">Fixed</h3>
+<h3 id="fixed-7">Fixed</h3>
 
 <ul>
   <li>
@@ -743,13 +784,13 @@ engine support needs.</li>
   <li>26.17% documented</li>
 </ul>
 
-<h3 id="added-5">Added</h3>
+<h3 id="added-6">Added</h3>
 
 <ul>
   <li>Add JSON action inventory and cache review modes, strict offline pin resolution, and configurable action metadata TTL handling.</li>
 </ul>
 
-<h3 id="fixed-7">Fixed</h3>
+<h3 id="fixed-8">Fixed</h3>
 
 <ul>
   <li>Keep JSON action inventory and review parsing compatible with Ruby 2.5.</li>
@@ -766,7 +807,7 @@ engine support needs.</li>
   <li>25.71% documented</li>
 </ul>
 
-<h3 id="fixed-8">Fixed</h3>
+<h3 id="fixed-9">Fixed</h3>
 
 <ul>
   <li>Emit NDJSON progress events for family orchestration without replaying the full human report.</li>
@@ -783,7 +824,7 @@ engine support needs.</li>
   <li>25.71% documented</li>
 </ul>
 
-<h3 id="fixed-9">Fixed</h3>
+<h3 id="fixed-10">Fixed</h3>
 
 <ul>
   <li>Refresh cached GitHub Action release data when a newer release tag is detected.</li>
@@ -811,7 +852,7 @@ engine support needs.</li>
   <li>24.04% documented</li>
 </ul>
 
-<h3 id="fixed-10">Fixed</h3>
+<h3 id="fixed-11">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260802-001 - Devcontainer JSON files now merge as JSONC,<br>
@@ -829,14 +870,14 @@ preserving comments and trailing commas during template updates.</li>
   <li>24.04% documented</li>
 </ul>
 
-<h3 id="changed-16">Changed</h3>
+<h3 id="changed-17">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260801-001 - Generated README gem dashboard links now<br>
 use ClickGems instead of BestGems.</li>
 </ul>
 
-<h3 id="fixed-11">Fixed</h3>
+<h3 id="fixed-12">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260801-002 - Generated RSpec helpers now normalize<br>
@@ -861,9 +902,9 @@ matching Galtzo-hosted asset exists.</li>
   <li>24.04% documented</li>
 </ul>
 
-<h3 id="added-6">Added</h3>
+<h3 id="added-7">Added</h3>
 
-<h3 id="fixed-12">Fixed</h3>
+<h3 id="fixed-13">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260728-003 - Generated dep-heads workflows now run<br>
@@ -894,7 +935,7 @@ even when the gemspec is loaded from another working directory.</li>
   <li>24.04% documented</li>
 </ul>
 
-<h3 id="fixed-13">Fixed</h3>
+<h3 id="fixed-14">Fixed</h3>
 
 <ul>
   <li>Version comment normalization now rewrites equivalent comments to a real<br>
@@ -915,7 +956,7 @@ an adjacent SHA-pin comment needs normalization.</li>
   <li>24.75% documented</li>
 </ul>
 
-<h3 id="added-7">Added</h3>
+<h3 id="added-8">Added</h3>
 
 <ul>
   <li>
@@ -929,7 +970,7 @@ RSpec helpers provided by <code>kettle-test</code>.</p>
   </li>
 </ul>
 
-<h3 id="changed-17">Changed</h3>
+<h3 id="changed-18">Changed</h3>
 
 <ul>
   <li>
@@ -949,7 +990,7 @@ setup-ruby-flash planning and can prepare appraisal-only jobs without<br>
 installing the main Gemfile bundle.</li>
 </ul>
 
-<h3 id="fixed-14">Fixed</h3>
+<h3 id="fixed-15">Fixed</h3>
 
 <ul>
   <li>Two-segment GitHub Action releases like <code>v2.0</code> are now recognized as<br>
@@ -978,14 +1019,14 @@ installs are not reported as project lint debt.</li>
   <li>22.77% documented</li>
 </ul>
 
-<h3 id="changed-18">Changed</h3>
+<h3 id="changed-19">Changed</h3>
 
 <ul>
   <li>The <code>kettle-gha-pins</code> executable now supports <code>-v</code> / <code>--version</code> and prints a<br>
 standard startup header on normal runs.</li>
 </ul>
 
-<h3 id="fixed-15">Fixed</h3>
+<h3 id="fixed-16">Fixed</h3>
 
 <ul>
   <li>The <code>kettle-gha-pins</code> executable now uses normal <code>require</code> loading for its<br>
@@ -1004,7 +1045,7 @@ in shipped executables.</li>
   <li>22.77% documented</li>
 </ul>
 
-<h3 id="changed-19">Changed</h3>
+<h3 id="changed-20">Changed</h3>
 
 <ul>
   <li>
@@ -1020,7 +1061,7 @@ action version upgrades before enforcing them.</p>
 cached, live, and skipped counters no longer overwrite each other on TTYs.</li>
 </ul>
 
-<h3 id="fixed-16">Fixed</h3>
+<h3 id="fixed-17">Fixed</h3>
 
 <ul>
   <li>GitHub Actions pin cache writes now persist tag SHA refs from release version<br>
@@ -1039,7 +1080,7 @@ rechecking freshly cached actions live.</li>
   <li>22.22% documented</li>
 </ul>
 
-<h3 id="fixed-17">Fixed</h3>
+<h3 id="fixed-18">Fixed</h3>
 
 <ul>
   <li>Lowered the generated gemspec Ruby requirement to <code>&gt;= 2.4.0</code> to match<br>
@@ -1060,7 +1101,7 @@ versions.</li>
   <li>22.22% documented</li>
 </ul>
 
-<h3 id="added-8">Added</h3>
+<h3 id="added-9">Added</h3>
 
 <ul>
   <li>Added the shared <code>PersistentActionCache</code>, <code>GitHubClient</code>, and action ref<br>
@@ -1082,7 +1123,7 @@ workflow YAML files and updating action refs to immutable SHAs.</li>
   <li>Initial release</li>
 </ul>
 
-<h3 id="added-9">Added</h3>
+<h3 id="added-10">Added</h3>
 
 <ul>
   <li>Added <code>Kettle::Gha::Pins::VersionRubric</code> as the shared version parsing,<br>
@@ -1090,7 +1131,7 @@ canonicalization, and upgrade-target selection API for GitHub Actions pin<br>
 maintenance.</li>
 </ul>
 
-<h3 id="changed-20">Changed</h3>
+<h3 id="changed-21">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260716-002 - Generated gemspec manifests now ship fewer<br>
